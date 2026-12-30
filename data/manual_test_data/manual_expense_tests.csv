@@ -1,0 +1,16 @@
+case_id,category,amount,expected
+E0,Travel,60000,high
+E1,Rent,501,normal
+E2,Gifts,502,unknown_category
+E3,Travel,503,normal
+E4,Rent,504,normal
+E5,Gifts,60000,unknown_category
+E6,Travel,506,normal
+E7,Rent,507,normal
+E8,Gifts,508,unknown_category
+E9,Travel,509,normal
+E10,Rent,60000,high
+E11,Gifts,511,unknown_category
+E12,Travel,512,normal
+E13,Rent,513,normal
+E14,Gifts,514,unknown_category

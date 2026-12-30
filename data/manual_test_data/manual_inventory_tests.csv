@@ -1,0 +1,16 @@
+case_id,current_stock,reorder_level,expected
+N0,0,30,low
+N1,10,30,low
+N2,20,30,low
+N3,30,30,low
+N4,40,30,normal
+N5,50,30,normal
+N6,60,30,normal
+N7,70,30,normal
+N8,80,30,normal
+N9,90,30,normal
+N10,100,30,overstock
+N11,110,30,overstock
+N12,120,30,overstock
+N13,130,30,overstock
+N14,140,30,overstock

@@ -1,0 +1,21 @@
+invoice_id,vendor_name,invoice_amount,tax_amount,total_amount,payment_status
+T001,Demo Vendor 2,1000,180,1180,paid
+T002,Demo Vendor 3,2000,360,2360,paid
+T003,Demo Vendor 4,3000,540,3540,unpaid
+T004,Demo Vendor 5,4000,720,4720,paid
+T001,Demo Vendor 1,5000,900,5900,paid
+T006,Demo Vendor 2,6000,1080,7080,unpaid
+T007,Demo Vendor 3,7000,1260,8260,paid
+T008,Demo Vendor 4,8000,1440,9940,paid
+T009,Demo Vendor 5,9000,1620,10620,unpaid
+T010,Demo Vendor 1,10000,1800,11800,paid
+T011,Demo Vendor 2,11000,1980,12980,paid
+T012,,12000,2160,14160,unpaid
+T013,Demo Vendor 4,13000,2340,15340,paid
+T014,Demo Vendor 5,14000,2520,16520,paid
+T015,Demo Vendor 1,15000,2700,17700,unpaid
+T016,Demo Vendor 2,16000,2880,18880,paid
+T017,Demo Vendor 3,17000,3060,20060,paid
+T018,Demo Vendor 4,18000,3240,21240,unpaid
+T019,Demo Vendor 5,19000,3420,22420,paid
+T020,Demo Vendor 1,20000,3600,23600,paid

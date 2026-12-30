@@ -1,0 +1,17 @@
+agno==3.3.6
+openai==3.76.1
+chromadb==1.5.9
+mcp==2.4.1
+pymupdf==2.3
+streamlit==1.69.0
+fastapi==0.169.1
+uvicorn==0.58.0
+sqlalchemy[asyncio]==2.1.10
+pandas==3.1.2
+pytest==9.2.0
+python-dotenv==1.2.5
+opentelemetry-sdk==1.46.2
+openinference-instrumentation-agno==1.2.9
+plotly
+matplotlib
+httpx

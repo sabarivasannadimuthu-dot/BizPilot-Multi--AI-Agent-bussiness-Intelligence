@@ -1,0 +1,16 @@
+case_id,previous,current,expected
+S0,1000,400,decline
+S1,1000,500,decline
+S2,1000,600,decline
+S3,1000,700,decline
+S4,1000,800,decline
+S5,1000,900,decline
+S6,1000,1000,flat
+S7,1000,1100,increase
+S8,1000,1200,increase
+S9,1000,1300,increase
+S10,1000,1400,increase
+S11,1000,1500,increase
+S12,1000,1600,unusual
+S13,1000,1700,unusual
+S14,1000,1800,unusual

@@ -1,0 +1,16 @@
+case_id,invoice_id,vendor_name,invoice_amount,tax_amount,total_amount,expected
+I0,M10,Demo Vendor 1,1000,180.0,1180.0,normal
+I1,M001,Demo Vendor 1,1100,198.0,1298.0,duplicate
+I2,M12,,1200,216.0,1416.0,missing
+I3,M13,Demo Vendor 1,1300,234.0,1584.0,wrong_total
+I4,M14,Demo Vendor 1,1400,252.0,1652.0,normal
+I5,M001,Demo Vendor 1,1500,270.0,1770.0,duplicate
+I6,M16,,1600,288.0,1888.0,missing
+I7,M17,Demo Vendor 1,1700,306.0,2056.0,wrong_total
+I8,M18,Demo Vendor 1,1800,324.0,2124.0,normal
+I9,M001,Demo Vendor 1,1900,342.0,2242.0,duplicate
+I10,M20,,2000,360.0,2360.0,missing
+I11,M21,Demo Vendor 1,2100,378.0,2528.0,wrong_total
+I12,M22,Demo Vendor 1,2200,396.0,2596.0,normal
+I13,M001,Demo Vendor 1,2300,414.0,2714.0,duplicate
+I14,M24,,2400,432.0,2832.0,missing

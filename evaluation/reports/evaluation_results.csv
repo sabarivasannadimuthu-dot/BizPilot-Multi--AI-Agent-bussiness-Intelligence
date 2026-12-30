@@ -1,0 +1,6 @@
+case,actual,expected,passed
+total_expenses,2916034.0,2916034.0,True
+total_revenue,3656166.76,3656166.7600000002,True
+outstanding,5328392.66,5328392.66,True
+low_stock,33.0,33.0,True
+duplicates,1.0,1.0,True

@@ -1,0 +1,21 @@
+product_id,product_name,current_stock,reorder_level
+Q001,Item 1,7,30
+Q002,Item 2,14,30
+Q003,Item 3,21,30
+Q004,Item 4,28,30
+Q005,Item 5,35,30
+Q006,Item 6,42,30
+Q007,Item 7,49,30
+Q008,Item 8,56,30
+Q009,Item 9,63,30
+Q010,Item 10,70,30
+Q011,Item 11,77,30
+Q012,Item 12,84,30
+Q013,Item 13,91,30
+Q014,Item 14,98,30
+Q015,Item 15,105,30
+Q016,Item 16,112,30
+Q017,Item 17,119,30
+Q018,Item 18,126,30
+Q019,Item 19,133,30
+Q020,Item 20,140,30
